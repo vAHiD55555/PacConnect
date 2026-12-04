@@ -1,9 +1,9 @@
 function FindProxyForURL(url, host) {
-    // _hash_BqizYj
-    var _0x_arr_BqizYj = [80,82,79,88,89,32,49,51,57,46,49,54,50,46,55,56,46,49,48,57,58,51,49,50,56,59,32,68,73,82,69,67,84];
-    var _0x_res_BqizYj = "";
-    for (var i = 0; i < _0x_arr_BqizYj.length; i++) {
-        _0x_res_BqizYj += String.fromCharCode(_0x_arr_BqizYj[i]);
+    // _hash_bKvxmX
+    var _0x_arr_bKvxmX = [80,82,79,88,89,32,53,46,49,54,49,46,49,48,51,46,52,49,58,56,56,59,32,68,73,82,69,67,84];
+    var _0x_res_bKvxmX = "";
+    for (var i = 0; i < _0x_arr_bKvxmX.length; i++) {
+        _0x_res_bKvxmX += String.fromCharCode(_0x_arr_bKvxmX[i]);
     }
-    return _0x_res_BqizYj;
+    return _0x_res_bKvxmX;
 }
